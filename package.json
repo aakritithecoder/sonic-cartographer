@@ -1,0 +1,15 @@
+{
+  "name": "sonic-cartographer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Draw ink on a living map. Every stroke becomes sound.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -n API,APP -c blue,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
